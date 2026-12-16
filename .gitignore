@@ -1,0 +1,10 @@
+# Antigravity / IDE noise
+.DS_Store
+.workbuddy/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Packaging
+dist/

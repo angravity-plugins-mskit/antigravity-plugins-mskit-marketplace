@@ -1,0 +1,96 @@
+{
+  "name": "antigravity-plugins-mskit-marketplace",
+  "description": "Antigravity plugins marketplace catalog for the mskit plugin family (trade, ima, seedream).",
+  "plugins": [
+    {
+      "name": "mskit-trade",
+      "displayName": "TradeKit",
+      "version": "2.1.1",
+      "description": "Foreign trade customer development team with specialist subagents and skills for buyer sourcing, background checks, Teyi lists, workbench ingestion, outreach emails and follow-up cadence.",
+      "logo": "https://raw.githubusercontent.com/angravity-plugins-mskit/antigravity-plugins-mskit-trade/main/assets/icon.png",
+      "suggestedPrompts": [
+        "Generate our company profile from the company introduction and product catalog I provide.",
+        "Develop customers in Germany: find leads, score them, write four-paragraph letters and ingest them into the workbench.",
+        "Run the next follow-up wave for our US customers, handle bounces and advance statuses."
+      ],
+      "author": {
+        "name": "MS&Kit",
+        "url": "https://github.com/angravity-plugins-mskit"
+      },
+      "homepage": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-trade",
+      "repository": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-trade",
+      "license": "MIT",
+      "keywords": [
+        "mskit",
+        "trade",
+        "foreign-trade",
+        "customer-development",
+        "crm",
+        "outreach",
+        "follow-up",
+        "sourcing"
+      ],
+      "source": {
+        "type": "git",
+        "url": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-trade.git",
+        "ref": "main"
+      }
+    },
+    {
+      "name": "mskit-ima",
+      "displayName": "ImaKit",
+      "version": "1.4.2",
+      "description": "IMA OpenAPI skills (notes + knowledge base) as two top-level skills. IMA Client ID / API Key are read from the mskit workbench MCP (mskit-mcp-server, AppData key ima-settings) — never from local files or environment variables.",
+      "logo": "https://raw.githubusercontent.com/angravity-plugins-mskit/antigravity-plugins-mskit-ima/main/assets/icon.png",
+      "suggestedPrompts": [
+        "Search my IMA notes for the meeting recap and append an action item to it.",
+        "Upload this PDF to my IMA knowledge base and add the article at this URL.",
+        "Create a new IMA note with the summary I provide and insert this local image."
+      ],
+      "author": {
+        "name": "MS&Kit",
+        "url": "https://github.com/angravity-plugins-mskit"
+      },
+      "homepage": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-ima",
+      "repository": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-ima",
+      "license": "MIT",
+      "keywords": [
+        "mskit",
+        "ima",
+        "notes",
+        "knowledge-base",
+        "腾讯ima"
+      ],
+      "source": {
+        "type": "git",
+        "url": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-ima.git",
+        "ref": "main"
+      }
+    },
+    {
+      "name": "mskit-seedream",
+      "displayName": "SeedreamKit",
+      "version": "4.4.0",
+      "description": "Seedream image generation: bundled MCP server for text-to-image, image-to-image, multi-image fusion, sequential generation and layer decomposition, plus the image-generation skill.",
+      "author": {
+        "name": "MS&Kit",
+        "url": "https://github.com/angravity-plugins-mskit"
+      },
+      "homepage": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-seedream",
+      "repository": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-seedream",
+      "license": "MIT",
+      "keywords": [
+        "mskit",
+        "seedream",
+        "image-generation",
+        "text-to-image",
+        "image-to-image"
+      ],
+      "source": {
+        "type": "git",
+        "url": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-seedream.git",
+        "ref": "main"
+      }
+    }
+  ]
+}
