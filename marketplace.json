@@ -1,13 +1,13 @@
 {
   "name": "antigravity-plugins-mskit-marketplace",
-  "description": "Antigravity plugins marketplace catalog for the mskit plugin family (trade, ima, seedream).",
+  "description": "Antigravity plugins for the mskit workbench.",
   "plugins": [
     {
       "name": "mskit-trade",
       "displayName": "TradeKit",
-      "version": "2.1.1",
+      "version": "2.1.2",
       "description": "Foreign trade customer development team with specialist subagents and skills for buyer sourcing, background checks, Teyi lists, workbench ingestion, outreach emails and follow-up cadence.",
-      "logo": "https://raw.githubusercontent.com/angravity-plugins-mskit/antigravity-plugins-mskit-trade/main/assets/icon.png",
+      "logo": "https://raw.githubusercontent.com/angravity-plugins-mskit/antigravity-plugins-mskit-marketplace/main/archives/mskit-trade-2.1.2-9e3f7551adad.png",
       "suggestedPrompts": [
         "Generate our company profile from the company introduction and product catalog I provide.",
         "Develop customers in Germany: find leads, score them, write four-paragraph letters and ingest them into the workbench.",
@@ -31,17 +31,17 @@
         "sourcing"
       ],
       "source": {
-        "type": "git",
-        "url": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-trade.git",
-        "ref": "main"
+        "type": "archive",
+        "url": "https://raw.githubusercontent.com/angravity-plugins-mskit/antigravity-plugins-mskit-marketplace/main/archives/mskit-trade-2.1.2-9e3f7551adad.zip",
+        "sha256": "9e3f7551adad418ae5646a8de29e33109c8ee33dc1b580c44baf8ee2ea847b18"
       }
     },
     {
       "name": "mskit-ima",
       "displayName": "ImaKit",
-      "version": "1.4.2",
+      "version": "1.4.3",
       "description": "IMA OpenAPI skills (notes + knowledge base) as two top-level skills. IMA Client ID / API Key are read from the mskit workbench MCP (mskit-mcp-server, AppData key ima-settings) — never from local files or environment variables.",
-      "logo": "https://raw.githubusercontent.com/angravity-plugins-mskit/antigravity-plugins-mskit-ima/main/assets/icon.png",
+      "logo": "https://raw.githubusercontent.com/angravity-plugins-mskit/antigravity-plugins-mskit-marketplace/main/archives/mskit-ima-1.4.3-e725b8419abf.png",
       "suggestedPrompts": [
         "Search my IMA notes for the meeting recap and append an action item to it.",
         "Upload this PDF to my IMA knowledge base and add the article at this URL.",
@@ -62,34 +62,9 @@
         "腾讯ima"
       ],
       "source": {
-        "type": "git",
-        "url": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-ima.git",
-        "ref": "main"
-      }
-    },
-    {
-      "name": "mskit-seedream",
-      "displayName": "SeedreamKit",
-      "version": "4.4.0",
-      "description": "Seedream image generation: bundled MCP server for text-to-image, image-to-image, multi-image fusion, sequential generation and layer decomposition, plus the image-generation skill.",
-      "author": {
-        "name": "MS&Kit",
-        "url": "https://github.com/angravity-plugins-mskit"
-      },
-      "homepage": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-seedream",
-      "repository": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-seedream",
-      "license": "MIT",
-      "keywords": [
-        "mskit",
-        "seedream",
-        "image-generation",
-        "text-to-image",
-        "image-to-image"
-      ],
-      "source": {
-        "type": "git",
-        "url": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-seedream.git",
-        "ref": "main"
+        "type": "archive",
+        "url": "https://raw.githubusercontent.com/angravity-plugins-mskit/antigravity-plugins-mskit-marketplace/main/archives/mskit-ima-1.4.3-e725b8419abf.zip",
+        "sha256": "e725b8419abf087312e5e40c3cbc3248c46e1712d1d5b5af7bcb01ff943121fb"
       }
     }
   ]

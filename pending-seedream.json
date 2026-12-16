@@ -1,0 +1,25 @@
+{
+  "name": "mskit-seedream",
+  "displayName": "SeedreamKit",
+  "version": "4.4.0",
+  "description": "Seedream image generation: bundled MCP server for text-to-image, image-to-image, multi-image fusion, sequential generation and layer decomposition, plus the image-generation skill.",
+  "author": {
+    "name": "MS&Kit",
+    "url": "https://github.com/angravity-plugins-mskit"
+  },
+  "homepage": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-seedream",
+  "repository": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-seedream",
+  "license": "MIT",
+  "keywords": [
+    "mskit",
+    "seedream",
+    "image-generation",
+    "text-to-image",
+    "image-to-image"
+  ],
+  "source": {
+    "type": "git",
+    "url": "https://github.com/angravity-plugins-mskit/antigravity-plugins-mskit-seedream.git",
+    "ref": "main"
+  }
+}
